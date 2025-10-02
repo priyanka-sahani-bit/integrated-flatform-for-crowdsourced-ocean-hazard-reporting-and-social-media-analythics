@@ -1,0 +1,64 @@
+html {
+  scroll-behavior: smooth;
+}
+
+#home {
+  background: linear-gradient(to right, #007bff, #00c6ff);
+}
+
+section {
+  padding-top: 80px;
+}
+
+h2 {
+  font-weight: bold;
+}
+
+.card {
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+h1{
+  font-weight: 900;
+  position: relative;
+  text-align: start;
+  padding-top: 70px;}
+h1::after{
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 4px;
+  background: black;
+  left: 0;
+  bottom: 0px;
+  transition: all 0.5s;
+ 
+}
+h1:hover::after{
+  width: 100%;
+  transition: 0.5s;
+}
+p{
+  font-weight: 900;
+  position: relative;
+  text-align: start;
+}
+p::after{
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 4px;
+  background: black;
+  left: 0;
+  bottom: 0px;
+  transition: all 1.0s;
+ 
+}
+p:hover::after{
+  width: 100%;
+  transition: 0.5s;
+}
